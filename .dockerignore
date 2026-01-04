@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Jupyter
+*.ipynb_checkpoints/
+notebook/
+
+# Data
+data/
+
+# IDE
+.vscode/
+
+# Git
+.git/
+.gitignore
+
+# Docs
+*.md
+!README.md
